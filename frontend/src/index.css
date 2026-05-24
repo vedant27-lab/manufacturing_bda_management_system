@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --foreground: 222 47% 11%;
+    --muted: 210 40% 94%;
+    --muted-foreground: 215 20% 35%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --border: 214 32% 87%;
+    --input: 214 32% 91%;
+    --ring: 199 89% 48%;
+    --primary: 198 87% 45%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 94%;
+    --secondary-foreground: 222 47% 11%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 24 10% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 160 84% 32%;
+    --success-foreground: 210 40% 98%;
+    --warning: 42 96% 50%;
+    --warning-foreground: 26 83% 14%;
+  }
+
+  .dark {
+    --background: 224 45% 8%;
+    --foreground: 210 40% 98%;
+    --muted: 223 28% 15%;
+    --muted-foreground: 216 15% 73%;
+    --card: 224 43% 11%;
+    --card-foreground: 210 40% 98%;
+    --border: 223 24% 20%;
+    --input: 223 24% 18%;
+    --ring: 192 95% 68%;
+    --primary: 192 95% 68%;
+    --primary-foreground: 224 45% 8%;
+    --secondary: 223 28% 15%;
+    --secondary-foreground: 210 40% 98%;
+    --accent: 39 92% 56%;
+    --accent-foreground: 30 40% 10%;
+    --destructive: 0 72% 53%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 160 84% 40%;
+    --success-foreground: 210 40% 98%;
+    --warning: 42 93% 58%;
+    --warning-foreground: 26 83% 14%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background bg-mesh font-sans text-foreground antialiased;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-2xl border border-white/35 bg-white/70 shadow-glass backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/45;
+  }
+
+  .glass-panel {
+    @apply rounded-[1.4rem] border border-white/25 bg-white/55 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/35;
+  }
+
+  .subtle-grid {
+    background-image: linear-gradient(
+        rgba(148, 163, 184, 0.07) 1px,
+        transparent 1px
+      ),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
